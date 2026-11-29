@@ -1,0 +1,17 @@
+# Build + runtime artefacts for this entry (fresh 29 Nov 2026)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+entry.png
+/output/
+*.tar.gz
+bundle-*.tar.gz
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+.env
+*.swp
+*~
